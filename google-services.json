@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "709032903896",
+    "project_id": "swipeeats-e2d8a",
+    "storage_bucket": "swipeeats-e2d8a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709032903896:android:d568baf0d29db8181743ad",
+        "android_client_info": {
+          "package_name": "com.tahacimen.swipeeats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNn7gNZ2fer-w5QmDTLNUYpPQyqI0VBY8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
